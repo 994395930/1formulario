@@ -1,0 +1,92 @@
+/* Configurações gerais da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Estilização da caixa do formulário */
+form {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 320px;
+}
+
+/* Título dentro do formulário */
+h2 {
+    margin-top: 0;
+    color: #333333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Organização dos blocos de cada campo */
+.campo-grupo {
+    margin-bottom: 15px;
+}
+
+/* Estilo dos textos dos rótulos */
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #666666;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Estilo das caixas de entrada de texto */
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* Efeito visual quando o usuário clica dentro da caixa */
+input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Estilo do botão de envio */
+button {
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+/* Efeito visual quando o mouse passa por cima do botão */
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Estilos para links de navegação no rodapé do formulário */
+.link-container {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.link-container a {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.link-container a:hover {
+    text-decoration: underline;
+}
